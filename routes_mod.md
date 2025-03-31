@@ -5,7 +5,7 @@ Path: `src/routes/mod.rs`
 ## Table of Contents
 
 * [mod index](#mod-index)
-* [mod container](#mod-container)
+* [mod instances](#mod-instances)
 
 ## Public Items
 
@@ -17,11 +17,11 @@ Path: `src/routes/mod.rs`
 pub mod index;
 ```
 
-### mod container
+### mod instances
 
 #### Definition
 
 ```rust
-pub mod container;
+pub mod instances;
 ```
 
